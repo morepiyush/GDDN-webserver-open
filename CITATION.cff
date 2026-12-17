@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+title: "GenesetDiseaseDrugNetwork (GDDN)"
+message: "If you use this web server or its source code in your research, please cite the preprint below."
+type: software
+authors:
+  - family-names: "More"
+    given-names: "Piyush"
+    orcid: "https://orcid.org/0000-0002-6232-6124"
+    affiliation: "Faculty of Biology, Johannes Gutenberg University of Mainz"
+  - family-names: "Fontaine"
+    given-names: "Jean-Fred"
+  - family-names: "ten Cate"
+    given-names: "Vincent"
+  - family-names: "Wild"
+    given-names: "Philipp S."
+  - family-names: "Andrade-Navarro"
+    given-names: "Miguel A."
+repository-code: "https://github.com/[username]/[repo-name]"
+url: "https://cbdm-01.zdv.uni-mainz.de/shiny/piyusmor/GDDN/"
+abstract: >-
+  Summary Omics technologies profile thousands of genetic and molecular features to provide a comprehensive and quantitative measure of the cellular state. Transcriptomics and proteomics have, especially, guided discoveries of the most important biomarkers and therapeutic targets. By virtue of ongoing developments in single-cell and spatial technologies, fields of targeted therapeutics and personalized medicine are rapidly advancing. However, downstream functional analysis and disease association still remain daunting tasks in bioinformatics. We address these challenges with the GenesetDiseaseDrugNetwork (GDDN) web server. GDDN facilitates functional discovery by connecting gene-sets to enriched diseases and their corresponding therapeutics in a single step. Using a ranking system that incorporates regulatory impact, specificity, and potency, GDDN effectively prioritizes drugs with the highest clinical relevance. Our platform facilitates the interpretation of omics outputs into disease associations and personalized drug identification.
+keywords:
+  - bioinformatics
+  - drug repurposing
+  - R Shiny
+  - disease enrichment
+  - drug prioritization
+  - network pharmacology
+license: Apache-2.0
+version: "2.7"
+date-released: "2026-05-26"
+preferred-citation:
+  type: article
+  title: "GenesetDiseaseDrugNetwork (GDDN): a web server for disease enrichment and drug prioritization"
+  authors:
+    - family-names: "More"
+      given-names: "Piyush"
+      orcid: "https://orcid.org/0000-0002-6232-6124"
+    - family-names: "Fontaine"
+      given-names: "Jean-Fred"
+    - family-names: "ten Cate"
+      given-names: "Vincent"
+    - family-names: "Wild"
+      given-names: "Philipp S."
+    - family-names: "Andrade-Navarro"
+      given-names: "Miguel A."
+  journal: "bioRxiv"
+  year: 2026
+  month: 5
+  doi: "10.64898/2026.05.22.727145"
+  url: "https://www.biorxiv.org/content/10.64898/2026.05.22.727145v1"

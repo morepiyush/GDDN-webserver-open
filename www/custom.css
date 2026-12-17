@@ -1,0 +1,8 @@
+/* NOTE: put this file in a subdirectory named "www" */
+
+#header {
+  position: fixed;
+  z-index: 100000;
+}
+
+/* TODO: push content down */

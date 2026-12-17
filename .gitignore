@@ -1,0 +1,37 @@
+# R history, session data, and user files
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+
+# RStudio project metadata
+.Rproj.user/
+
+# Shiny / rsconnect deployment configs (contains account/server tokens)
+rsconnect/
+
+# renv local library & caches (backup to renv/.gitignore)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Plots, temp files, and knit/render artifacts
+Rplots.pdf
+*_cache/
+/cache/
+*.utf8.md
+*.knit.md
+
+# Environment variables and secrets (e.g., NCBI/PubMed API keys)
+.Renviron
+.env
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
